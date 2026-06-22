@@ -1,0 +1,73 @@
+body{
+    background: #000000;
+    color: #ffffff;
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+}
+header{
+    background: url('//wsl.localhost/Ubuntu/home/jeybee/national_park/serengeti_national_park/header2.jpg');
+    color: #ffffff;
+    padding: 100px;
+    text-align: center;
+}
+header h1{
+    font-size: 50px;
+    font-weight: bold;
+    margin: 0px;
+    color:#fff200de;
+    text-align:left;
+}
+header p{
+    font-size: 20px;
+    margin: 0px;
+    color:#ffffff;
+    text-align:center;
+}
+#accessibility{
+    background-origin: content-box;
+    color: #fff;
+    font-size: 10px;
+    padding: 20px 20px;
+    margin: 0px;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 1em;
+    text-align: center;
+    background: #a6a6a68f;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 1em;
+    width: 30%;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+#btn1{
+    background: #fbff00;
+    color: #000000;
+    padding: 10px 20px;
+    border: 1px solid #ffffff88;
+    border-radius: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+#btn2{
+    background: #2d2d2d;
+    color: #ffffff;
+    padding: 5px 10px;
+    margin: 10px;
+    border: 1px solid #ffffff88;
+    border-radius: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+#section-qrcode{
+    align-items: left;
+
+}

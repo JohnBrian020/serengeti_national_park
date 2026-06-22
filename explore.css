@@ -1,0 +1,78 @@
+body{
+    background: #000000;
+    color: #ffffff;
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+}
+header{
+    padding: 2em;
+    margin: 20px;
+    border: 1px solid #00000088;
+    align-items: center;
+}
+header h1{
+    font-size: 50px;
+    font-weight: bold;
+    margin: 0px;
+    color:#fff200de;
+    text-align:left;
+}
+header nav{
+    display: flex;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+header nav ul{
+    list-style: none;
+    align-items: center;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+header nav ul li{
+    margin: 0 10px;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+header nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1em;
+}
+.explore{
+    background-image: url('//wsl.localhost/Ubuntu/home/jeybee/national_park/serengeti_national_park/wildbeests.jpg');
+    background-size: cover;
+    padding: 4em;
+    margin: 2em;
+}
+.explore h2{
+    font-size: 10px;
+    font-weight: bold;
+    margin: 0px;
+    color:#ffffff7c;
+    text-align:left;
+}
+.explore h3{
+    font-size: 40px;
+    margin: 0px;
+    color:#ffffff;
+    text-align:left;
+}
+.explore p{
+    font-size: 20px;
+    margin: 0px;
+    color:#ffffff;
+    text-align:left;
+}
